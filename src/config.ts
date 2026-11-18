@@ -19,11 +19,11 @@ export const SITE_CONFIG = {
   downloads: {
     trialDurationDays: 7,
     windows: {
-      trial7Days: 'https://drive.google.com/file/d/1J_TvtbRdMc-7w3J6KOh1npihcwplmKGQ/view?usp=drive_link',
+      trial7Days: 'https://drive.google.com/file/d/1ZhU7b9LpI0I045viOgfB6h3FA21Hle39/view?usp=drive_link',
       standard: 'https://drive.google.com/file/d/1-rTEnwMeu7sRZ-uImMUIq_crZfh_e-TX/view?usp=drive_link',
     },
     android: {
-      trial7Days: 'https://drive.google.com/file/d/1I6nJJDa_0J7z_bPP3I5mhZBXO6sApjpG/view?usp=drive_link',
+      trial7Days: 'https://drive.google.com/file/d/1Gy_A6khciu036YCAx2yhkTIaOESoPzTH/view?usp=drive_link',
       standard: 'https://drive.google.com/file/d/1MKuxGTOvzMWjHWx5OC5V9KPt6biYZaSy/view?usp=drive_link',
     },
   },
