@@ -1,21 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import { Cairo, Inter } from 'next/font/google';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
-
-const cairo = Cairo({
-  subsets: ['arabic', 'latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-cairo',
-  display: 'swap',
-});
-
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -43,9 +28,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" data-theme="dark" suppressHydrationWarning className={`${cairo.variable} ${inter.variable}`}>
+    <html lang="ar" dir="rtl" data-theme="dark" suppressHydrationWarning>
       <head>
         <meta name="color-scheme" content="dark" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var r=document.documentElement;var p=location.pathname;var isEn=(p==='/en'||p.indexOf('/en/')===0);r.lang=isEn?'en':'ar';r.dir=isEn?'ltr':'rtl';var t=localStorage.getItem('mo2-theme');var theme=(t==='light'||t==='dark')?t:'dark';r.setAttribute('data-theme',theme);var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',theme);}catch(e){}})();`,
